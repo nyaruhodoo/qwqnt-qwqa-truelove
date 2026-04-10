@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "esnext",
+    "types": ["node", "electron", "@qwqnt/types/main"]
+  },
+  "include": [
+    "src/main/**/*",
+    "src/preload/**/*",
+    "src/*",
+    "src/types/**/*",
+    "./*"
+  ]
+}
